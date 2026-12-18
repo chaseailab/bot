@@ -1,0 +1,12 @@
+{
+  "bot_token": "",
+  "admin_ids": [],
+  "poll_timeout": 30,
+  "allow_reclaim": false,
+  "welcome_text": "🎁 欢迎！\n\n点击下面的按钮，即可领取一个账号。\n每人限领 1 个，领完不补。",
+  "claim_button": "领取账号",
+  "no_stock_text": "😢 账号已经发完了。\n请稍后再来，或者联系管理员。",
+  "already_text": "你已经领过了 ✅\n\n账号：{account}\n密码：{password}\n\n如需重置请联系管理员。",
+  "success_text": "🎉 领取成功！\n\n账号：{account}\n密码：{password}\n\n⚠️ 请立即保存，消息删除后无法找回。",
+  "stock_warning": 10
+}
