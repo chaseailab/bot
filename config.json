@@ -1,0 +1,14 @@
+{
+  "bot_token": "",
+  "admin_ids": [],
+  "poll_timeout": 30,
+  "allow_reclaim": false,
+  "welcome_text": "🎁 欢迎！\n\n点击下面的按钮，即可领取一个账号。\n每人限领 1 个，领完不补。\n\n📌 领取后会告诉你登录地址、用户名和密码。",
+  "claim_button": "领取账号",
+  "no_stock_text": "😢 账号已经发完了。\n请稍后再来，或者联系管理员。",
+  "already_text": "你已经领过了 ✅\n\n账号：{account}\n密码：{password}\n\n如需重置请联系管理员。",
+  "success_text": "🎉 领取成功！\n\n账号：{account}\n密码：{password}\n\n⚠️ 请立即保存，消息删除后无法找回。",
+  "stock_warning": 10,
+  "default_site": "https://agy.bykey.ai/",
+  "usage_text": "📌 使用方法\n\n1. 打开登录地址：{site}\n2. 用户名：{account}\n3. 密码：{password}\n\n⚠️ 请勿修改密码。\n⚠️ 仅限本人使用，请勿转发给他人。\n⚠️ 多人同时登录可能被挤下线，请错峰使用。"
+}
